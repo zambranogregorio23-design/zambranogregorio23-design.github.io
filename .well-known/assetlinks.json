@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.acopiocacao.app",
+        "sha256_cert_fingerprints": ["0E:C2:9A:3E:1C:5E:5C:3B:9C:B3:6B:85:96:1C:D2:63:02:EB:DF:E6:F4:90:51:88:E5:96:1B:1D:72:E1:52:D5"]
+      }
+    }]
